@@ -8,20 +8,39 @@
 </head>
 <body>
 
-    <header>
-        <h1>Plattform zum Spielen nicht blockierter Spiele auf dem Chromebook</h1>
-    </header>
+<header>
+    <div class="logo">UNBLOCKED</div>
+    <h1>Plattform zum Spielen nicht blockierter Spiele auf dem Chromebook</h1>
+</header>
 
-    <main>
-        <div class="search-area">
-            <input type="text" id="search" placeholder="Spiele suchen...">
-        </div>
+<main>
+    <input
+        type="text"
+        id="search"
+        placeholder="Spiele suchen..."
+        autocomplete="off"
+    >
 
-        <section class="games" id="games">
-        </section>
-    </main>
+    <section class="games" id="games">
 
-    <script src="script.js"></script>
+        <article class="game" data-name="Minecraft">
+            <img src="assets/minecraft.jpg" alt="Minecraft">
+            <h2>Minecraft</h2>
+        </article>
+
+        <article class="game" data-name="Geometry Dash">
+            <img src="assets/geometrydash.jpg" alt="Geometry Dash">
+            <h2>Geometry Dash</h2>
+        </article>
+
+        <article class="game" data-name="Retro Bowl">
+            <img src="assets/retrobowl.jpg" alt="Retro Bowl">
+            <h2>Retro Bowl</h2>
+        </article>
+
+    </section>
+</main>
+
+<script src="script.js"></script>
 </body>
 </html>
-
